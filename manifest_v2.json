@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979815116831",
+    "restype": "watchface",
+    "name": "机械胶囊",
+    "description": "### 玩法\n- 三排滚轮依次显示小时、分钟、秒。轻点顶部和底部可各自开关暖白灯。\n- 两盏灯都亮时，可拨动任意一枚滚轮，同一排数字联动。松手后继续转动一小段，再回到当前时间。\n- **退出互动**：关掉任意一盏灯，即可恢复系统手势。需要更换表盘时，再长按屏幕进入系统表盘选择。\n\n### How to play\n- The three rows show hours, minutes, and seconds. Tap the top or bottom lamp to toggle it independently.\n- With both lamps on, swipe either roller. The two rollers in its row move together and coast back to the current time when released.\n- **Exit interaction mode:** Turn off either lamp to restore system gestures. Then touch and hold the watch face if you want to switch it.\n\n### 售后支持 / Support\n任何体验问题以及意见都可以联系我。安装或使用遇到问题时，欢迎私信 Kidming，附上手环完整型号和问题截图，我会帮你排查。\n\nPlease message Kidming with any issues or feedback. For installation or usage problems, include your exact band model and a screenshot so I can help.",
+    "preview": [
+      "media/机械胶囊-01-上下灯光-动态演示.webp",
+      "media/机械胶囊-02-同排滚轮-动态演示.webp",
+      "media/机械胶囊-03-惯性回位-动态演示.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/机械胶囊.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/机械胶囊.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/机械胶囊.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/机械胶囊.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
