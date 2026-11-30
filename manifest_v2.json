@@ -21,24 +21,48 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/机械胶囊.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/机械胶囊-小米手环11-r33.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化了灯光显示效果。"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/机械胶囊.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/机械胶囊-小米手环11-r33.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化了灯光显示效果。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/机械胶囊.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/机械胶囊-小米手环11-r33.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化了灯光显示效果。"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/机械胶囊.bin",
-      "versionCode": 65536
+      "version": "1.0.1",
+      "file_name": "downloads/机械胶囊-小米手环11-r33.bin",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "优化了灯光显示效果。"
+        }
+      ]
     }
   },
   "ext": {
